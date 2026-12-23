@@ -163,10 +163,10 @@ JDMS/
 ## Règles du projet qui priment sur les plugins
 
 - **`core/` ne dépend ni de Windows, ni de Tauri, ni de SQLite.** Tous les ports sont dans `core/application`. Le découpage `core` / `features` / `shared` des plugins ne vaut que pour React.
-- **RustDoc en français** : une phrase de résumé, puis `# Arguments`, `# Returns` et `# Errors` selon la signature. `# Author` sur les types et les traits, jamais sur les fonctions. Rien sur les champs, les constantes et les tests.
+- **RustDoc en anglais**, dans le style de [Rust by Example](https://doc.rust-lang.org/rust-by-example/meta/doc.html) : une phrase de résumé, une prose courte avec des liens vers les éléments cités, `# Examples` exécuté par `cargo test`, `# Errors` si la fonction renvoie un `Result`. Ni `# Arguments` ni `# Returns`. Pas de `# Author`. Rien sur les champs, les constantes et les tests.
 - **Aucun commentaire** en tête de fichier ni dans le corps des fonctions.
 - **Tests unitaires obligatoires** pour chaque fichier de `core/`. Noms en Rust : `should_<résultat>_when_<situation>`, tout en minuscules.
-- **Langues** : identifiants et noms de fichiers en anglais, textes affichés en français.
+- **Langues** : identifiants, noms de fichiers et documentation du code en anglais, textes affichés en français.
 - **Volet Spring Boot des plugins** : sans objet ici.
 - **Mémoire des agents** : ne rien écrire dans `.claude/agent-memory/` sans accord explicite.
 
