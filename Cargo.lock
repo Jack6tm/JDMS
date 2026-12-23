@@ -3,10 +3,27 @@
 version = 4
 
 [[package]]
+name = "jdms-application"
+version = "0.1.0"
+dependencies = [
+ "jdms-domain",
+ "jdms-test-support",
+ "thiserror",
+]
+
+[[package]]
 name = "jdms-domain"
 version = "0.1.0"
 dependencies = [
  "thiserror",
+]
+
+[[package]]
+name = "jdms-test-support"
+version = "0.1.0"
+dependencies = [
+ "jdms-application",
+ "jdms-domain",
 ]
 
 [[package]]
